@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="container mx-auto px-4 py-8">
+      <!-- Title -->
+      <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">
+        AOC 22B20JH2 22" 100Hz 1ms IPS FHD Monitor
+      </h1>
+
+      <div class="flex flex-col lg:flex-row gap-8 max-w-7xl mx-auto">
+        <!-- Left Side  -->
+        <div class="lg:w-1/2">
+          <div
+            class="mb-4 flex items-center justify-center rounded-lg p-8"
+            style="min-height: 400px"
+          >
+            <img
+              id="mainImage"
+              src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-08-500x500.webp"
+              alt="AOC Monitor"
+              class="max-w-full object-contain"
+            />
+          </div>
+
+          <!-- Thumbnail Images -->
+          <div class="flex gap-3 justify-start">
+            <button
+              class="thumbnail-btn border-2 border-blue-500 rounded-md overflow-hidden w-20 h-20 flex-shrink-0"
+              onclick="changeImage('https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-02-500x500.webp')"
+            >
+              <img
+                src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-02-500x500.webp"
+                alt="View 1"
+                class="w-full h-full object-cover"
+              />
+            </button>
+            <button
+              class="thumbnail-btn border-2 border-gray-300 rounded-md overflow-hidden w-20 h-20 flex-shrink-0"
+              onclick="changeImage('https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-05-500x500.webp')"
+            >
+              <img
+                src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-05-500x500.webp"
+                alt="View 2"
+                class="w-full h-full object-cover"
+              />
+            </button>
+
+            <button
+              class="thumbnail-btn border-2 border-gray-300 rounded-md overflow-hidden w-20 h-20 flex-shrink-0"
+              onclick="changeImage('https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-06-500x500.webp')"
+            >
+              <img
+                src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-06-500x500.webp"
+                alt="View 4"
+                class="w-full h-full object-cover"
+              />
+            </button>
+            <button
+              class="thumbnail-btn border-2 border-gray-300 rounded-md overflow-hidden w-20 h-20 flex-shrink-0"
+              onclick="changeImage('https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-03-500x500.webp')"
+            >
+              <img
+                src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-03-500x500.webp"
+                alt="View 5"
+                class="w-full h-full object-cover"
+              />
+            </button>
+            <button
+              class="thumbnail-btn border-2 border-gray-300 rounded-md overflow-hidden w-20 h-20 flex-shrink-0"
+              onclick="changeImage('https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-04-500x500.webp')"
+            >
+              <img
+                src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/24b20jh2/24b20jh2-04-500x500.webp"
+                alt="View 3"
+                class="w-full h-full object-cover"
+              />
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="lg:w-1/2">
+          <!-- Price -->
+          <div class="flex flex-wrap items-start gap-6 mb-6 pb-6 border-b">
+            <div>
+              <span class="text-sm text-gray-600">Price: </span>
+              <span class="text-3xl font-bold text-gray-900">12,000৳</span>
+            </div>
+            <div>
+              <span class="text-sm text-gray-600">Regular Price: </span>
+              <span class="text-lg text-gray-500 line-through">12,500৳</span>
+            </div>
+            <div>
+              <span class="text-sm text-gray-600">Status: </span>
+              <span class="text-green-600 font-semibold">In Stock</span>
+            </div>
+          </div>
+
+          <!-- Product Code -->
+          <div class="mb-6 text-sm">
+            <span class="text-gray-600">Product Code: </span>
+            <span class="font-semibold text-gray-900">40561</span>
+            <span class="text-gray-600 ml-6">Brand: </span>
+            <span class="font-semibold text-gray-900">AOC</span>
+          </div>
+
+          <!-- Key Features -->
+          <div class="mb-8">
+            <h2 class="text-xl font-bold text-gray-900 mb-3">Key Features</h2>
+            <div class="space-y-2 text-gray-700">
+              <p><span class="font-semibold">Model:</span> 22B20JH2</p>
+              <p>
+                <span class="font-semibold">Resolution:</span> FHD (1920 x 1080)
+              </p>
+              <p><span class="font-semibold">Display:</span> IPS, 100Hz, 1ms</p>
+              <p>
+                <span class="font-semibold">Ports:</span> 1x VGA, 1x HDMI 1.4
+              </p>
+              <p>
+                <span class="font-semibold">Features:</span> AdaptiveSync,
+                3-Sided Frameless
+              </p>
+            </div>
+            <a
+              href="https://www.startech.com.bd/aoc-22b20jh2-fhd-monitor"
+              class="text-orange-600 font-semibold inline-block mt-3 hover:underline"
+              >View More Info</a
+            >
+          </div>
+
+          <!-- Payment -->
+          <div class="mb-8">
+            <h2 class="text-xl font-bold text-gray-900 mb-4">
+              Payment Options
+            </h2>
+            <div class="flex flex-col md:flex-row gap-4">
+              <label
+                class="flex-1 border-2 border-blue-600 rounded-lg p-5 cursor-pointer hover:bg-blue-50 transition"
+              >
+                <div class="flex items-start gap-3">
+                  <input
+                    type="radio"
+                    name="payment"
+                    value="cash"
+                    class="mt-8 accent-blue-600 w-5 h-5"
+                    checked
+                  />
+                  <div>
+                    <div class="text-2xl font-bold text-gray-900 mb-1">
+                      12,000৳
+                    </div>
+                    <div class="text-sm font-semibold text-gray-700 mb-1">
+                      Cash Discount Price
+                    </div>
+                    <div class="text-xs text-gray-600">
+                      Online / Cash Payment
+                    </div>
+                  </div>
+                </div>
+              </label>
+
+              <!-- EMI Option -->
+              <label
+                class="flex-1 border-2 border-blue-600 rounded-lg p-5 cursor-pointer hover:bg-blue-50 transition"
+              >
+                <div class="flex items-start gap-3">
+                  <input type="radio" name="payment" value="emi" class="mt-8 accent-blue-600 w-5 h-5"/>
+                  <div>
+                    <div class="text-2xl font-bold text-gray-900 mb-1">
+                      1,042৳/month
+                    </div>
+                    <div class="text-sm text-gray-600 mb-1">
+                      Regular Price: 12,500৳
+                    </div>
+                    <div class="text-xs text-gray-600">
+                      0% EMI for up to 12 Months***
+                    </div>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Quantity and Buy Button -->
+          <div class="flex items-center gap-4">
+            <div
+              class="flex items-center border-2 border-gray-300 rounded-lg overflow-hidden"
+            >
+              <button
+                onclick="decreaseQuantity()"
+                class="w-12 h-12 text-2xl font-bold text-gray-700 hover:bg-gray-100 transition flex items-center justify-center"
+              >
+                −
+              </button>
+              <input
+                type="number"
+                id="quantity"
+                value="1"
+                min="1"
+                class="w-16 h-12 text-center border-x-2 border-gray-300 font-semibold text-lg"
+                readonly
+              />
+              <button
+                onclick="increaseQuantity()"
+                class="w-12 h-12 text-2xl font-bold text-gray-700 hover:bg-gray-100 transition flex items-center justify-center"
+              >
+                +
+              </button>
+            </div>
+            <button
+              class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-200 shadow-md"
+            >
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- javascript -->
+    <script src="./js/app.js"></script>
+  </body>
+</html>
