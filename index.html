@@ -170,7 +170,12 @@
                 class="flex-1 border-2 border-blue-600 rounded-lg p-5 cursor-pointer hover:bg-blue-50 transition"
               >
                 <div class="flex items-start gap-3">
-                  <input type="radio" name="payment" value="emi" class="mt-8 accent-blue-600 w-5 h-5"/>
+                  <input
+                    type="radio"
+                    name="payment"
+                    value="emi"
+                    class="mt-8 accent-blue-600 w-5 h-5"
+                  />
                   <div>
                     <div class="text-2xl font-bold text-gray-900 mb-1">
                       1,042৳/month
@@ -194,7 +199,7 @@
             >
               <button
                 onclick="decreaseQuantity()"
-                class="w-12 h-12 text-2xl font-bold text-gray-700 hover:bg-gray-100 transition flex items-center justify-center"
+                class="w-12 h-12 text-2xl font-bold text-gray-700 hover:bg-gray-100 transition flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 −
               </button>
